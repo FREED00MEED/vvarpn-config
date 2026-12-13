@@ -1,0 +1,65 @@
+{
+  "update": {
+    "latest_version_code": 1,
+    "latest_version_name": "0.1.0",
+    "download_url": "https://t.me/vvarpn_bot",
+    "changelog": "Первый публичный MVP: WARP Zapret QUIC, раздельный обход РФ-приложений и браузерных подсетей."
+  },
+  "promo": {
+    "enabled": false,
+    "badge": "PREMIUM",
+    "title": "VVARPN Премиум для iOS и ПК",
+    "subtitle": "Стабильные серверы VLESS Reality через Happ и Incy с правилом РФ напрямую",
+    "cta_label": "Открыть",
+    "url": "https://t.me/vvarpn_bot?start=premium"
+  },
+  "bot_url": "https://t.me/vvarpn_bot",
+  "support_url": "https://t.me/vvarpn_support",
+  "premium_url": "https://t.me/vvarpn_bot?start=premium",
+  "telemetry_endpoint": "",
+  "operator_warp_hints": {
+    "default": [
+      "188.114.96.3:1701|awg_zapret_quic",
+      "162.159.195.2:908|awg_junk_med",
+      "162.159.192.10:4500|wg_direct"
+    ],
+    "wifi": [
+      "188.114.96.3:1701|awg_zapret_quic",
+      "162.159.195.2:908|awg_junk_med",
+      "162.159.192.10:4500|wg_direct"
+    ],
+    "mobile_megafon": [
+      "188.114.96.3:1701|awg_zapret_quic",
+      "162.159.193.5:854|awg_zapret_quic",
+      "162.159.195.2:908|awg_junk_med"
+    ],
+    "mobile_mts": [
+      "162.159.192.10:4500|awg_zapret_quic",
+      "188.114.96.3:1701|awg_cps_quic",
+      "162.159.195.2:908|awg_junk_med"
+    ],
+    "mobile_beeline": [
+      "162.159.195.2:908|awg_zapret_quic",
+      "188.114.96.3:1701|awg_junk_med"
+    ],
+    "mobile_tele2": [
+      "162.159.193.5:854|awg_zapret_quic",
+      "162.159.192.2:500|awg_junk_med"
+    ]
+  },
+  "operator_dpi_hints": {
+    "default": [
+      "fake_ttl4_dense_split",
+      "pure_ladder_disorder_6",
+      "tlsrec_5_split_long",
+      "game_chat_split_focus",
+      "fake_ttl8_orig_split"
+    ],
+    "wifi": [
+      "fake_ttl4_dense_split",
+      "pure_ladder_disorder_6",
+      "tlsrec_5_split_long",
+      "game_chat_split_focus"
+    ]
+  }
+}
