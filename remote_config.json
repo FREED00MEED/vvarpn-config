@@ -49,17 +49,18 @@
   },
   "operator_dpi_hints": {
     "default": [
-      "fake_ttl4_dense_split",
-      "pure_ladder_disorder_6",
+      "pure_dual_host_split_no_fake",
+      "pure_multi_disorder_tls_classic",
+      "combo_multi_strategy_universal",
       "tlsrec_5_split_long",
-      "game_chat_split_focus",
-      "fake_ttl8_orig_split"
+      "ciadpi_deep_yt_ladder"
     ],
     "wifi": [
-      "fake_ttl4_dense_split",
-      "pure_ladder_disorder_6",
+      "pure_dual_host_split_no_fake",
+      "pure_multi_disorder_tls_classic",
+      "combo_multi_strategy_universal",
       "tlsrec_5_split_long",
-      "game_chat_split_focus"
+      "ciadpi_deep_yt_ladder"
     ]
   }
 }
