@@ -1,9 +1,11 @@
 {
   "update": {
-    "latest_version_code": 4,
-    "latest_version_name": "0.2.2",
+    "latest_version_code": 5,
+    "latest_version_name": "0.2.3",
     "download_url": "https://t.me/vvarpn_bot",
-    "changelog": "Исправлен вылет VPN при запуске Speedtest и других приложений с резким сбросом соединений, сохранение диагностических логов на диск, приоритет Zapret QUIC."
+    "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
+    "apk_sha256": "",
+    "changelog": "Встроенное обновление приложения прямо в VVARPN без перехода в Telegram, стабильность под Speedtest и сохранение логов на диск."
   },
   "promo": {
     "enabled": false,
