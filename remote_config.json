@@ -1,9 +1,9 @@
 {
   "update": {
-    "latest_version_code": 3,
-    "latest_version_name": "0.2.1",
+    "latest_version_code": 4,
+    "latest_version_name": "0.2.2",
     "download_url": "https://t.me/vvarpn_bot",
-    "changelog": "Приоритет Zapret QUIC при первом подключении, фиксированное положение кнопки подключения, исправлен свайп в настройках, отправка диагностических логов в 1 клик."
+    "changelog": "Исправлен вылет VPN при запуске Speedtest и других приложений с резким сбросом соединений, сохранение диагностических логов на диск, приоритет Zapret QUIC."
   },
   "promo": {
     "enabled": false,
