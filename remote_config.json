@@ -1,11 +1,11 @@
 {
   "update": {
-    "latest_version_code": 6,
-    "latest_version_name": "0.2.4",
+    "latest_version_code": 7,
+    "latest_version_name": "0.2.5",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "e1f184c2b0eb472ad5bcaab2138e1971cf9c8614503a1f3452ea90c348823a4a",
-    "changelog": "Исправлен обход Google Поиска напрямую (PQ TLS ClientHello), новая 3-вкладочная панель маршрутизации (Основные, Сайты, Приложения) с живым применением правил."
+    "apk_sha256": "b680a4364fff42bdaa334c3e1d1530ebcea7ba31d84e057d28d9ad2ad4fda8ef",
+    "changelog": "Расширенные параметры (выбор и закрепление профиля/узла WARP, стратегии и флаги DPI, DoH/DoT DNS, MTU, QUIC, IPv6, Watchdog) и автоотправка отчётов об ошибках при включённой телеметрии."
   },
   "promo": {
     "enabled": false,
