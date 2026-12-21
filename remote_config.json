@@ -1,12 +1,12 @@
 {
   "update": {
-    "latest_version_code": 9,
+    "latest_version_code": 10,
     "min_version_code": 0,
-    "latest_version_name": "1.0.1",
+    "latest_version_name": "1.0.2",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "0a9f64bff734b85944d12c792ad832578577da56fb3b8921dc550ec1a8353958",
-    "changelog": "Удалённое управление режимами, системные уведомления и поддержка умной ротации партнёрских баннеров."
+    "apk_sha256": "18b3c8a6b6f263507d1115c465105800125901b5abf16a7e9851d208c978f93c",
+    "changelog": "Детектор блокировки по «белым спискам» с подбором платного/партнёрского VPN, включён показ баннеров и автогенерация карточек из Telegram-ссылок."
   },
   "features": {
     "service_enabled": true,
@@ -37,7 +37,7 @@
   "promos": [
     {
       "id": "vvarpn_channel",
-      "enabled": false,
+      "enabled": true,
       "badge": "КАНАЛ",
       "title": "Новости и обновления VVARPN",
       "subtitle": "Свежие узлы, инструкции для iOS/ПК и быстрые анонсы релизов",
@@ -67,6 +67,15 @@
       "max_version_code": 0
     }
   ],
+  "whitelist_fallback": {
+    "title": "Обнаружена блокировка по «белым спискам»",
+    "message": "В этой сети оператор пропускает только российские сайты и блокирует зарубежные серверы. Бесплатный WARP и DPI здесь не смогут пробиться.",
+    "paid_enabled": false,
+    "paid_cta_label": "Перейти на VVARPN Премиум",
+    "paid_url": "https://t.me/vvarpn_bot?start=premium",
+    "partner_title": "Рабочие VPN для обхода белых списков (Telegram):",
+    "partner_vpns": []
+  },
   "bot_url": "https://t.me/vvarpn_bot",
   "support_url": "https://t.me/vvarpn_chat",
   "premium_url": "https://t.me/vvarpn_bot?start=premium",
