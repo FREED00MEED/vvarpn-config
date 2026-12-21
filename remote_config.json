@@ -1,12 +1,12 @@
 {
   "update": {
-    "latest_version_code": 14,
+    "latest_version_code": 15,
     "min_version_code": 0,
-    "latest_version_name": "1.0.6",
+    "latest_version_name": "1.0.7",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "ef39ba59a74446cdcfd491fa9c67cc2157c5a9684abd12f4672ca086027ea95a",
-    "changelog": "Карусель баннеров со свайпом и автолистанием над карточкой мониторинга, быстрая смена узла/стратегии, DNS и маршрутизации прямо на главном экране, «умный» переподбор с защитой от ухудшения WARP/Telegram."
+    "apk_sha256": "43552c88b1989d66d4ce6f42c702146a668f1d7c605d7adfc5bf42d0283271ef",
+    "changelog": "Список статуса и пинга 10 сервисов (YouTube, Telegram, Instagram, WhatsApp, Discord, ChatGPT, Gemini и др.) прямо в приложении, глубокий комбинаторный подбор DPI (как ByeByeDPI) с замером реальной скорости и защитой от обрыва 16 КБ."
   },
   "features": {
     "service_enabled": true,
