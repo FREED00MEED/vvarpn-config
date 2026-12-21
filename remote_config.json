@@ -1,12 +1,12 @@
 {
   "update": {
-    "latest_version_code": 12,
+    "latest_version_code": 13,
     "min_version_code": 0,
-    "latest_version_name": "1.0.4",
+    "latest_version_name": "1.0.5",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "e3e9acd682cea16f1b874687396e5276fce219eee1bb4437ac9225105b32badf",
-    "changelog": "Автопроверка Telegram при выборе и мониторинге WARP (автосмена конфига при сбое Telegram), устранены ложные срабатывания «белых списков» на мобильной сети, ускорен переход на DPI при блокировке WARP."
+    "apk_sha256": "e26bc0d6ee58e3533fa1fb7b798f884ffc8e5463ebdfb38de7d84b1321458679",
+    "changelog": "Новые мобильные DPI-стратегии ByeByeDPI (OOB/DisOOB/Drop-SACK/EndFake), посервисная сборка YouTube/GV/IMG сразу при подключении, блокировка QUIC на уровне TUN в режиме DPI и проксирование аватарок/описаний баннеров через Cloudflare."
   },
   "features": {
     "service_enabled": true,
