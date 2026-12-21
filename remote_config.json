@@ -1,12 +1,12 @@
 {
   "update": {
-    "latest_version_code": 11,
+    "latest_version_code": 12,
     "min_version_code": 0,
-    "latest_version_name": "1.0.3",
+    "latest_version_name": "1.0.4",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "6151b376ee22b427c758e37dda372344b9beb85c0be694c0e9c83e7a31855ce9",
-    "changelog": "Мгновенная предпроверка «белых списков» (~2.5 с) и детектор троттлинга, стабильная работа Telegram через WARP, аватарки и тематические иконки баннеров."
+    "apk_sha256": "e3e9acd682cea16f1b874687396e5276fce219eee1bb4437ac9225105b32badf",
+    "changelog": "Автопроверка Telegram при выборе и мониторинге WARP (автосмена конфига при сбое Telegram), устранены ложные срабатывания «белых списков» на мобильной сети, ускорен переход на DPI при блокировке WARP."
   },
   "features": {
     "service_enabled": true,
@@ -35,44 +35,6 @@
     "url": "https://t.me/vvarpn_bot?start=premium"
   },
   "promos": [
-    {
-      "id": "tg_XQVeeNAk",
-      "enabled": true,
-      "badge": "VPN",
-      "title": "LiteVPN Pay",
-      "subtitle": "Проверенный сервис-партнёр в Telegram",
-      "cta_label": "Открыть",
-      "url": "https://t.me/LiPayments_roobot?start=_tgr_ywEHVkVhNTQy",
-      "image_url": "https://cdn4.telesco.pe/file/exQ9AfSDejpzSMdEj1Ae3TnMvfZRW_96hsHNVYIU320iBqLkeHeVeXZJDhqTmu0hUGxJ2Dh0K8v6ue65A3QMR4BTlUZaPxE77SYmM3U3_vRhGRLVsdl6zEvg-HGbM9c0jjaJ5nBEMlT93MQLbowRE4yh6AvK65aw2YM7zNK8a47uy4iK5LQK3zOL7aTbkZ5BslvWpPIDYXmJzTYk25HlMECVKrwX0PmM8Mez-yYuMyHL1LLVhdd1IDg0pqArShvAI0aKi9xhPOKIPu9YLTy-irc2EOhHI9ciZ31oV1UzQS6zD1jrs8F49YmvijHQ35xGejF3LQUNoot7TZGZE8zwIg.jpg",
-      "tags": [
-        "general",
-        "whitelist",
-        "vpn",
-        "telegram"
-      ],
-      "weight": 1,
-      "min_version_code": 0,
-      "max_version_code": 0
-    },
-    {
-      "id": "tg_kRqSDdG2",
-      "enabled": true,
-      "badge": "VPN",
-      "title": "@VPN_Progrise_bot",
-      "subtitle": "Проверенный сервис-партнёр в Telegram",
-      "cta_label": "Открыть",
-      "url": "https://t.me/VPN_Progrise_bot?start=_tgr_x36z_XAwNjky",
-      "image_url": "",
-      "tags": [
-        "general",
-        "whitelist",
-        "vpn",
-        "telegram"
-      ],
-      "weight": 1,
-      "min_version_code": 0,
-      "max_version_code": 0
-    },
     {
       "id": "vvarpn_channel",
       "enabled": true,
@@ -112,46 +74,7 @@
     "paid_cta_label": "Перейти на VVARPN Премиум",
     "paid_url": "https://t.me/vvarpn_bot?start=premium",
     "partner_title": "Рабочие VPN для обхода белых списков (Telegram):",
-    "partner_vpns": [
-      {
-        "id": "tg_XQVeeNAk",
-        "enabled": true,
-        "badge": "VPN",
-        "title": "LiteVPN Pay",
-        "subtitle": "Проверенный сервис-партнёр в Telegram",
-        "cta_label": "Открыть",
-        "url": "https://t.me/LiPayments_roobot?start=_tgr_ywEHVkVhNTQy",
-        "image_url": "https://cdn4.telesco.pe/file/exQ9AfSDejpzSMdEj1Ae3TnMvfZRW_96hsHNVYIU320iBqLkeHeVeXZJDhqTmu0hUGxJ2Dh0K8v6ue65A3QMR4BTlUZaPxE77SYmM3U3_vRhGRLVsdl6zEvg-HGbM9c0jjaJ5nBEMlT93MQLbowRE4yh6AvK65aw2YM7zNK8a47uy4iK5LQK3zOL7aTbkZ5BslvWpPIDYXmJzTYk25HlMECVKrwX0PmM8Mez-yYuMyHL1LLVhdd1IDg0pqArShvAI0aKi9xhPOKIPu9YLTy-irc2EOhHI9ciZ31oV1UzQS6zD1jrs8F49YmvijHQ35xGejF3LQUNoot7TZGZE8zwIg.jpg",
-        "tags": [
-          "general",
-          "whitelist",
-          "vpn",
-          "telegram"
-        ],
-        "weight": 1,
-        "min_version_code": 0,
-        "max_version_code": 0
-      },
-      {
-        "id": "tg_kRqSDdG2",
-        "enabled": true,
-        "badge": "VPN",
-        "title": "@VPN_Progrise_bot",
-        "subtitle": "Проверенный сервис-партнёр в Telegram",
-        "cta_label": "Открыть",
-        "url": "https://t.me/VPN_Progrise_bot?start=_tgr_x36z_XAwNjky",
-        "image_url": "",
-        "tags": [
-          "general",
-          "whitelist",
-          "vpn",
-          "telegram"
-        ],
-        "weight": 1,
-        "min_version_code": 0,
-        "max_version_code": 0
-      }
-    ]
+    "partner_vpns": []
   },
   "bot_url": "https://t.me/vvarpn_bot",
   "support_url": "https://t.me/vvarpn_chat",
