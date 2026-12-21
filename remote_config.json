@@ -18,7 +18,7 @@
   "bot_url": "https://t.me/vvarpn_bot",
   "support_url": "https://t.me/vvarpn_chat",
   "premium_url": "https://t.me/vvarpn_bot?start=premium",
-  "telemetry_endpoint": "https://b18c268b8d1d97.app.lhr.life/api/v1/telemetry/success",
+  "telemetry_endpoint": "https://vvarpn-worker.vvarpn.workers.dev/api/v1/telemetry/success",
   "operator_warp_hints": {
     "default": [
       "162.159.192.5:1701|awg_zapret_quic",
