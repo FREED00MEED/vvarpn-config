@@ -36,6 +36,24 @@
   },
   "promos": [
     {
+      "id": "tg_kRqSDdG2",
+      "enabled": true,
+      "badge": "VPN",
+      "title": "@VPN_Progrise_bot",
+      "subtitle": "Проверенный сервис-партнёр в Telegram",
+      "cta_label": "Открыть",
+      "url": "https://t.me/VPN_Progrise_bot?start=_tgr_x36z_XAwNjky",
+      "tags": [
+        "general",
+        "whitelist",
+        "vpn",
+        "telegram"
+      ],
+      "weight": 1,
+      "min_version_code": 0,
+      "max_version_code": 0
+    },
+    {
       "id": "vvarpn_channel",
       "enabled": true,
       "badge": "КАНАЛ",
@@ -74,7 +92,26 @@
     "paid_cta_label": "Перейти на VVARPN Премиум",
     "paid_url": "https://t.me/vvarpn_bot?start=premium",
     "partner_title": "Рабочие VPN для обхода белых списков (Telegram):",
-    "partner_vpns": []
+    "partner_vpns": [
+      {
+        "id": "tg_kRqSDdG2",
+        "enabled": true,
+        "badge": "VPN",
+        "title": "@VPN_Progrise_bot",
+        "subtitle": "Проверенный сервис-партнёр в Telegram",
+        "cta_label": "Открыть",
+        "url": "https://t.me/VPN_Progrise_bot?start=_tgr_x36z_XAwNjky",
+        "tags": [
+          "general",
+          "whitelist",
+          "vpn",
+          "telegram"
+        ],
+        "weight": 1,
+        "min_version_code": 0,
+        "max_version_code": 0
+      }
+    ]
   },
   "bot_url": "https://t.me/vvarpn_bot",
   "support_url": "https://t.me/vvarpn_chat",
