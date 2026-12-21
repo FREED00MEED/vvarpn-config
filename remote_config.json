@@ -1,11 +1,11 @@
 {
   "update": {
-    "latest_version_code": 7,
-    "latest_version_name": "0.2.5",
+    "latest_version_code": 8,
+    "latest_version_name": "1.0.0",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "b680a4364fff42bdaa334c3e1d1530ebcea7ba31d84e057d28d9ad2ad4fda8ef",
-    "changelog": "Расширенные параметры (выбор и закрепление профиля/узла WARP, стратегии и флаги DPI, DoH/DoT DNS, MTU, QUIC, IPv6, Watchdog) и автоотправка отчётов об ошибках при включённой телеметрии."
+    "apk_sha256": "a1127957483a2987b5d0f856eae3d3a519bee0d174cae36cc6bef5210b00ea9a",
+    "changelog": "Публичный релиз v1.0.0: постоянная релизная подпись APK, облачный бэкенд Cloudflare и обновлённый обход блокировок. При обновлении с тестовых версий 0.2.x сначала удалите старую версию и установите новую."
   },
   "promo": {
     "enabled": false,
