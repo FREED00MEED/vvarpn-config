@@ -1,11 +1,30 @@
 {
   "update": {
-    "latest_version_code": 8,
-    "latest_version_name": "1.0.0",
+    "latest_version_code": 9,
+    "min_version_code": 0,
+    "latest_version_name": "1.0.1",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "a1127957483a2987b5d0f856eae3d3a519bee0d174cae36cc6bef5210b00ea9a",
-    "changelog": "Публичный релиз v1.0.0: постоянная релизная подпись APK, облачный бэкенд Cloudflare и обновлённый обход блокировок. При обновлении с тестовых версий 0.2.x сначала удалите старую версию и установите новую."
+    "apk_sha256": "0a9f64bff734b85944d12c792ad832578577da56fb3b8921dc550ec1a8353958",
+    "changelog": "Удалённое управление режимами, системные уведомления и поддержка умной ротации партнёрских баннеров."
+  },
+  "features": {
+    "service_enabled": true,
+    "disabled_message": "",
+    "warp_enabled": true,
+    "dpi_enabled": true,
+    "smart_dns_allowed": true,
+    "smart_routing_allowed": true,
+    "promo_enabled": true,
+    "min_version_code": 0
+  },
+  "notice": {
+    "enabled": false,
+    "level": "info",
+    "title": "",
+    "message": "",
+    "cta_label": "",
+    "url": ""
   },
   "promo": {
     "enabled": false,
@@ -15,6 +34,39 @@
     "cta_label": "Открыть",
     "url": "https://t.me/vvarpn_bot?start=premium"
   },
+  "promos": [
+    {
+      "id": "vvarpn_channel",
+      "enabled": false,
+      "badge": "КАНАЛ",
+      "title": "Новости и обновления VVARPN",
+      "subtitle": "Свежие узлы, инструкции для iOS/ПК и быстрые анонсы релизов",
+      "cta_label": "Открыть",
+      "url": "https://t.me/vvarpn",
+      "tags": [
+        "general"
+      ],
+      "weight": 1,
+      "min_version_code": 0,
+      "max_version_code": 0
+    },
+    {
+      "id": "partner_template_ai",
+      "enabled": false,
+      "badge": "ПАРТНЁР",
+      "title": "Шаблон партнёрского оффера (ИИ / боты)",
+      "subtitle": "Замените title/subtitle/url на вашу реферальную ссылку и поставьте enabled: true",
+      "cta_label": "Перейти",
+      "url": "https://t.me/vvarpn_bot",
+      "tags": [
+        "ai",
+        "general"
+      ],
+      "weight": 2,
+      "min_version_code": 0,
+      "max_version_code": 0
+    }
+  ],
   "bot_url": "https://t.me/vvarpn_bot",
   "support_url": "https://t.me/vvarpn_chat",
   "premium_url": "https://t.me/vvarpn_bot?start=premium",
