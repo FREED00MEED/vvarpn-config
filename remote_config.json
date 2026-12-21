@@ -36,6 +36,44 @@
   },
   "promos": [
     {
+      "id": "tg_XQVeeNAk",
+      "enabled": true,
+      "badge": "VPN",
+      "title": "LiteVPN Pay",
+      "subtitle": "Проверенный сервис-партнёр в Telegram",
+      "cta_label": "Открыть",
+      "url": "https://t.me/LiPayments_roobot?start=_tgr_ywEHVkVhNTQy",
+      "image_url": "https://cdn4.telesco.pe/file/exQ9AfSDejpzSMdEj1Ae3TnMvfZRW_96hsHNVYIU320iBqLkeHeVeXZJDhqTmu0hUGxJ2Dh0K8v6ue65A3QMR4BTlUZaPxE77SYmM3U3_vRhGRLVsdl6zEvg-HGbM9c0jjaJ5nBEMlT93MQLbowRE4yh6AvK65aw2YM7zNK8a47uy4iK5LQK3zOL7aTbkZ5BslvWpPIDYXmJzTYk25HlMECVKrwX0PmM8Mez-yYuMyHL1LLVhdd1IDg0pqArShvAI0aKi9xhPOKIPu9YLTy-irc2EOhHI9ciZ31oV1UzQS6zD1jrs8F49YmvijHQ35xGejF3LQUNoot7TZGZE8zwIg.jpg",
+      "tags": [
+        "general",
+        "whitelist",
+        "vpn",
+        "telegram"
+      ],
+      "weight": 1,
+      "min_version_code": 0,
+      "max_version_code": 0
+    },
+    {
+      "id": "tg_kRqSDdG2",
+      "enabled": true,
+      "badge": "VPN",
+      "title": "@VPN_Progrise_bot",
+      "subtitle": "Проверенный сервис-партнёр в Telegram",
+      "cta_label": "Открыть",
+      "url": "https://t.me/VPN_Progrise_bot?start=_tgr_x36z_XAwNjky",
+      "image_url": "",
+      "tags": [
+        "general",
+        "whitelist",
+        "vpn",
+        "telegram"
+      ],
+      "weight": 1,
+      "min_version_code": 0,
+      "max_version_code": 0
+    },
+    {
       "id": "vvarpn_channel",
       "enabled": true,
       "badge": "КАНАЛ",
@@ -74,7 +112,46 @@
     "paid_cta_label": "Перейти на VVARPN Премиум",
     "paid_url": "https://t.me/vvarpn_bot?start=premium",
     "partner_title": "Рабочие VPN для обхода белых списков (Telegram):",
-    "partner_vpns": []
+    "partner_vpns": [
+      {
+        "id": "tg_XQVeeNAk",
+        "enabled": true,
+        "badge": "VPN",
+        "title": "LiteVPN Pay",
+        "subtitle": "Проверенный сервис-партнёр в Telegram",
+        "cta_label": "Открыть",
+        "url": "https://t.me/LiPayments_roobot?start=_tgr_ywEHVkVhNTQy",
+        "image_url": "https://cdn4.telesco.pe/file/exQ9AfSDejpzSMdEj1Ae3TnMvfZRW_96hsHNVYIU320iBqLkeHeVeXZJDhqTmu0hUGxJ2Dh0K8v6ue65A3QMR4BTlUZaPxE77SYmM3U3_vRhGRLVsdl6zEvg-HGbM9c0jjaJ5nBEMlT93MQLbowRE4yh6AvK65aw2YM7zNK8a47uy4iK5LQK3zOL7aTbkZ5BslvWpPIDYXmJzTYk25HlMECVKrwX0PmM8Mez-yYuMyHL1LLVhdd1IDg0pqArShvAI0aKi9xhPOKIPu9YLTy-irc2EOhHI9ciZ31oV1UzQS6zD1jrs8F49YmvijHQ35xGejF3LQUNoot7TZGZE8zwIg.jpg",
+        "tags": [
+          "general",
+          "whitelist",
+          "vpn",
+          "telegram"
+        ],
+        "weight": 1,
+        "min_version_code": 0,
+        "max_version_code": 0
+      },
+      {
+        "id": "tg_kRqSDdG2",
+        "enabled": true,
+        "badge": "VPN",
+        "title": "@VPN_Progrise_bot",
+        "subtitle": "Проверенный сервис-партнёр в Telegram",
+        "cta_label": "Открыть",
+        "url": "https://t.me/VPN_Progrise_bot?start=_tgr_x36z_XAwNjky",
+        "image_url": "",
+        "tags": [
+          "general",
+          "whitelist",
+          "vpn",
+          "telegram"
+        ],
+        "weight": 1,
+        "min_version_code": 0,
+        "max_version_code": 0
+      }
+    ]
   },
   "bot_url": "https://t.me/vvarpn_bot",
   "support_url": "https://t.me/vvarpn_chat",
