@@ -1,12 +1,12 @@
 {
   "update": {
-    "latest_version_code": 17,
+    "latest_version_code": 18,
     "min_version_code": 0,
-    "latest_version_name": "1.0.9",
+    "latest_version_name": "1.0.10",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "8b42c13f7adaae6c7b19ed657730903d37119126fc6254718b6d6732c01cb2ab",
-    "changelog": "Новогодняя тема (падающий снег, ледяная кнопка → тёплый камин при подключении), новый логотип VVARPN (VV=W) и очистка от ложных срабатываний Google Play Защиты (убран REQUEST_INSTALL_PACKAGES и обфускация R8)."
+    "apk_sha256": "d1256f751695b4798081793cd797dd36a710b73a3754053565805cd74fafdb1c",
+    "changelog": "Исправлено воспроизведение видео YouTube в режиме DPI: убраны подсети РФ-операторов (GGC) из обхода TUN в DPI, отключён принудительный системный DNS для googlevideo.com, добавлена полная совместимость со стратегиями ByeByeDPI (слитные флаги -o1 -d1+s, мульти-группы -Ar/-At и UDP/QUIC)."
   },
   "features": {
     "service_enabled": true,
