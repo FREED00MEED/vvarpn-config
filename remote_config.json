@@ -1,12 +1,12 @@
 {
   "update": {
-    "latest_version_code": 15,
+    "latest_version_code": 16,
     "min_version_code": 0,
-    "latest_version_name": "1.0.7",
+    "latest_version_name": "1.0.8",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "43552c88b1989d66d4ce6f42c702146a668f1d7c605d7adfc5bf42d0283271ef",
-    "changelog": "Список статуса и пинга 10 сервисов (YouTube, Telegram, Instagram, WhatsApp, Discord, ChatGPT, Gemini и др.) прямо в приложении, глубокий комбинаторный подбор DPI (как ByeByeDPI) с замером реальной скорости и защитой от обрыва 16 КБ."
+    "apk_sha256": "ed9c4e67ec3b5099ddb35f0d22ccafba4f9336698f52b7e6637e87672e39841b",
+    "changelog": "Проверка 32 сервисов с логотипами, поиском и подробными подпунктами (как в ByeByeDPI), реальная проверка видео-потока YouTube GGC (>24 КБ) без ложного DNS, ручной и автоподбор DPI для каждого сервиса отдельно, умная авто-эскалация при подключении."
   },
   "features": {
     "service_enabled": true,
