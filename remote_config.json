@@ -1,12 +1,12 @@
 {
   "update": {
-    "latest_version_code": 19,
+    "latest_version_code": 20,
     "min_version_code": 0,
-    "latest_version_name": "1.0.11",
+    "latest_version_name": "1.0.12",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "cfac74cb126e3c375803a879ad1b2fa59d3406692e2c60d93830f2cd911ca6ac",
-    "changelog": "Новый оригинальный логотип VVARPN (стелс-крыло VV→W, пробивающее барьер), а также полностью перерисованные векторные иконки всех 32 сервисов в стиле оригинальных брендов (WhatsApp, ChatGPT, Claude, Grok, Discord, Signal, Figma, Google, Netflix, Reddit, GitHub и др.)."
+    "apk_sha256": "cc39eb60f99a0ad8983e6fcb9314f9430160a33699f4653aa93d922d4286d8c9",
+    "changelog": "Новый минималистичный логотип VV→W, мгновенное запоминание рабочего движка при смене Wi-Fi/мобильного, прямой доступ к TikTok и открытым сайтам, усиленный DPI-обход WhatsApp и Telegram, узоры обледенения, пульсирующий ореол и искры от снежинок на кнопке, цветные иконки в настройках, упрощённая проверка сервисов и убрана линия в шапке режима эксперта."
   },
   "features": {
     "service_enabled": true,
@@ -444,7 +444,6 @@
       "twitter.com",
       "twimg.com",
       "t.co",
-      "cloudflare.com",
       "cloudflareclient.com",
       "ntc.party",
       "openai.com",
@@ -457,13 +456,9 @@
       "rutracker.org",
       "proton.me",
       "signal.org",
-      "patreon.com",
-      "vimeo.com",
       "soundcloud.com",
-      "medium.com",
       "linkedin.com",
-      "netflix.com",
-      "tiktok.com"
+      "netflix.com"
     ]
   }
 }
