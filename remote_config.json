@@ -1,12 +1,12 @@
 {
   "update": {
-    "latest_version_code": 20,
+    "latest_version_code": 21,
     "min_version_code": 0,
-    "latest_version_name": "1.0.12",
+    "latest_version_name": "1.0.13",
     "download_url": "https://t.me/vvarpn_bot",
     "apk_url": "https://github.com/FREED00MEED/vvarpn-config/releases/latest/download/vvarpn.apk",
-    "apk_sha256": "cc39eb60f99a0ad8983e6fcb9314f9430160a33699f4653aa93d922d4286d8c9",
-    "changelog": "Новый минималистичный логотип VV→W, мгновенное запоминание рабочего движка при смене Wi-Fi/мобильного, прямой доступ к TikTok и открытым сайтам, усиленный DPI-обход WhatsApp и Telegram, узоры обледенения, пульсирующий ореол и искры от снежинок на кнопке, цветные иконки в настройках, упрощённая проверка сервисов и убрана линия в шапке режима эксперта."
+    "apk_sha256": "4ea05e8da1419a715bd341f33956ae73d89a11c321ba383fc3d7871b77254168",
+    "changelog": "Точная проверка сообщений WhatsApp через AWS Edge (TLS без SNI), новый логотип — расколотый VPN-щит с VV, реалистичный хаотичный лёд и трещины на замёрзшей кнопке, плавное дыхание каминного свечения без колец и мягкое испарение точно в месте касания снежинок."
   },
   "features": {
     "service_enabled": true,
